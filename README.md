@@ -1,48 +1,74 @@
-<h1 align="left">Hi 👋</h1>
-<h2 align="left">I'm Hristina Korlevska</h2>
-<h3 align="left">QA Engineer & QA Cooridinator</h3>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:1F9D55,100:6E4BD8&text=Hristina%20Korlevska&fontColor=ffffff&fontSize=52&fontAlignY=36&desc=QA%20Engineer%20%C2%B7%20Breaking%20things%20before%20your%20users%20do&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Hristina Korlevska – QA Engineer"/>
 
-<p align="left">
- I'm a dedicated QA Engineer with over 5 years of experience in Software Development, specializing in both Automation and Manual Testing.
- From conducting comprehensive tests to optimizing performance, I'm the gatekeeper of quality in the development process.
+<p align="center">
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=900&color=1F9D55&center=true&vCenter=true&width=620&lines=npx+playwright+test+--project%3Dquality;Migrated+Puppeteer+%E2%86%92+Playwright;Built+an+AI+agent+that+reviews+code;600+%E2%86%92+1%2C300%2B+test+cases+and+counting" alt="Typing intro"/></a>
 </p>
 
-- 🔭 I’m currently working on **Playwright, K6, GitHub Actions, Jenkins**
-- 🌱 I'm actively studying **innovative automation strategies.**
-- 👨‍💻 I’m looking to collaborate on **Playwright UI Testing, API Testing.**
-- 📫 Ask me about **Testing Process, Playwright, k6, CI/CD.**
-
-<h3 align="left">💬 Connect with me</h3>
-<p align="left">
-  <a href="https://www.linkedin.com/in/korlevskahristina/" target="blank">
-    <img align="center" src="https://img.shields.io/badge/-LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="linkedin" />
-  </a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/korlevskahristina/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:korlevska.hristina@gmail.com"><img src="https://img.shields.io/badge/Say_hi-6E4BD8?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email"/></a>
+  <img src="https://img.shields.io/badge/📍_Germany-1F9D55?style=for-the-badge" alt="Based in Germany"/>
 </p>
 
-# 💻 Tech Stack
+<br/>
 
-## ⚙️ Automation and Test Tools:
-![Playwright](https://img.shields.io/badge/Playwright-%23191919.svg?style=for-the-badge&logo=playwright&logoColor=white)
-![Cucumber](https://img.shields.io/badge/Cucumber-%232C8727.svg?style=for-the-badge&logo=cucumber&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-%23FF6C37.svg?style=for-the-badge&logo=postman&logoColor=white)
-![k6](https://img.shields.io/badge/k6-%23000000.svg?style=for-the-badge&logo=k6&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white)
-![Git](https://img.shields.io/badge/Git-%23F05032.svg?style=for-the-badge&logo=git&logoColor=white)
-![Swagger](https://img.shields.io/badge/Swagger-%2385EA2D.svg?style=for-the-badge&logo=swagger&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234EA94B.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![Kibana](https://img.shields.io/badge/Kibana-%23005571.svg?style=for-the-badge&logo=kibana&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
+### `$ whoami`
 
-## 💻 Programming Languages:
-![TypeScript](https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)
+QA Engineer at **Krieger Digital** with 7 years across test automation, QA coordination and team leadership.
+I test web and mobile apps, write Playwright in TypeScript, and use AI to make quality work faster and smarter.
+I speak English, German and Macedonian.
 
-## 📋 Product Management:
-![Jira](https://img.shields.io/badge/Jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white)
-![TestRail](https://img.shields.io/badge/TestRail-%23F29111.svg?style=for-the-badge&logo=testrail&logoColor=white)
-![Confluence](https://img.shields.io/badge/Confluence-%23172BF4.svg?style=for-the-badge&logo=confluence&logoColor=white)
+### `$ npx playwright test career.spec.ts`
 
+```diff
+Running 6 tests using 1 worker
 
++ ✓  coverage   › grew the suite from 600 → 1,300+ test cases
++ ✓  migration  › moved the framework from Puppeteer → Playwright
++ ✓  ai         › built an AI code-review agent (-30% review effort)
++ ✓  ai         › AI in dev & QA workflows (+30% productivity, +20% coverage)
++ ✓  framework  › built a framework from scratch (-40% test cycle time)
++ ✓  leadership › led 12 QAs, mentored 7 juniors, 40+ interviews
 
+  6 passed (7y)
+```
 
+### `$ git log --oneline career`
 
+```text
+* 2024 ── QA Engineer              @ Krieger Digital         (HEAD → present)
+* 2021 ── QA Engineer & Coordinator @ Aristocrat Interactive
+* 2020 ── Product Team Lead        @ Cylindo (now Chaos)
+* 2019 ── QA & Data Analyst        @ Cylindo (now Chaos)    (initial commit)
+```
+
+### `$ cat toolbox.json`
+
+<p align="left">
+  <b>Testing</b><br/>
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=playwright,postman,k6,swagger&perline=10" alt="Playwright, Postman, k6, Swagger"/>
+</p>
+<p align="left">
+  <b>AI-assisted engineering</b><br/>
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=claude,githubcopilot&perline=10" alt="Claude Code, GitHub Copilot"/>
+</p>
+<p align="left">
+  <b>Code, CI/CD &amp; infra</b><br/>
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=ts,js,jenkins,docker,git,aws,mongodb&perline=10" alt="TypeScript, JavaScript, Jenkins, Docker, Git, AWS, MongoDB"/>
+</p>
+<p align="left">
+  <b>Process</b><br/>
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=jira,confluence&perline=10" alt="Jira, Confluence"/> <sub>+ TestRail</sub>
+</p>
+
+### `$ git status`
+
+```text
+On branch exploring-ai
+Changes being worked on:
+  🤖  AI agents in QA: code review, test generation, self-healing tests
+  🧠  AI-assisted engineering with Claude Code & GitHub Copilot
+  🤝  Open to collaborate on Playwright, API & performance testing
+```
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:1F9D55,100:6E4BD8" width="100%" alt=""/>
