@@ -1,74 +1,96 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:1F9D55,100:6E4BD8&text=Hristina%20Korlevska&fontColor=ffffff&fontSize=52&fontAlignY=36&desc=QA%20Engineer%20%C2%B7%20Breaking%20things%20before%20your%20users%20do&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Hristina Korlevska – QA Engineer"/>
 
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=900&color=1F9D55&center=true&vCenter=true&width=620&lines=npx+playwright+test+--project%3Dquality;Migrated+Puppeteer+%E2%86%92+Playwright;Built+an+AI+agent+that+reviews+code;600+%E2%86%92+1%2C300%2B+test+cases+and+counting" alt="Typing intro"/></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=900&color=1F9D55&center=true&vCenter=true&width=620&lines=npx+playwright+test+--project%3Dquality;Automate+the+boring.+Test+the+risky." alt="Typing intro"/></a>
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/korlevskahristina/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:korlevska.hristina@gmail.com"><img src="https://img.shields.io/badge/Say_hi-6E4BD8?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email"/></a>
-  <img src="https://img.shields.io/badge/📍_Germany-1F9D55?style=for-the-badge" alt="Based in Germany"/>
 </p>
 
 <br/>
 
 ### `$ whoami`
 
-QA Engineer at **Krieger Digital** with 7 years across test automation, QA coordination and team leadership.
+QA Engineer with 7 years across test automation, QA coordination and team leadership.
 I test web and mobile apps, write Playwright in TypeScript, and use AI to make quality work faster and smarter.
-I speak English, German and Macedonian.
 
-### `$ npx playwright test career.spec.ts`
+#### In plain words
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><b>Test apps before customers do</b><br/>I make sure websites and mobile apps work the way they should.</td>
+    <td width="50%" valign="top"><b>Automate the repetitive</b><br/>I write tests that run on their own and catch problems early.</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><b>Check what happens behind the scenes</b><br/>I test the systems behind apps (APIs), so data is sent and saved correctly.</td>
+    <td width="50%" valign="top"><b>Keep apps fast</b><br/>I check that apps stay quick when lots of people use them at once.</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><b>Guard every release</b><br/>I set up automatic checks, so every change is tested before it goes live.</td>
+    <td width="50%" valign="top"><b>Work smarter with AI</b><br/>I use AI tools to speed up testing and code reviews.</td>
+  </tr>
+</table>
+
+### `$ npx playwright test skills.spec.ts`
 
 ```diff
-Running 6 tests using 1 worker
+Running 5 tests using 1 worker
 
-+ ✓  coverage   › grew the suite from 600 → 1,300+ test cases
-+ ✓  migration  › moved the framework from Puppeteer → Playwright
-+ ✓  ai         › built an AI code-review agent (-30% review effort)
-+ ✓  ai         › AI in dev & QA workflows (+30% productivity, +20% coverage)
-+ ✓  framework  › built a framework from scratch (-40% test cycle time)
-+ ✓  leadership › led 12 QAs, mentored 7 juniors, 40+ interviews
++ ✓  e2e      › UI, regression & end-to-end suites with Playwright
++ ✓  api      › REST API testing & schema validation
++ ✓  perf     › load & stress testing with k6
++ ✓  ci       › automated quality gates in CI/CD pipelines
++ ✓  ai       › AI agents for code review & test generation
 
-  6 passed (7y)
+  5 passed (7y)
 ```
 
 ### `$ git log --oneline career`
 
 ```text
-* 2024 ── QA Engineer              @ Krieger Digital         (HEAD → present)
-* 2021 ── QA Engineer & Coordinator @ Aristocrat Interactive
-* 2020 ── Product Team Lead        @ Cylindo (now Chaos)
-* 2019 ── QA & Data Analyst        @ Cylindo (now Chaos)    (initial commit)
+* 11/2024 – present  QA Engineer               @ Krieger Digital  (HEAD)
+* 10/2021 – 09/2023  QA Engineer & Coordinator @ Aristocrat Interactive
+* 11/2020 – 10/2021  Product Team Lead         @ Cylindo (now Chaos)
+* 11/2019 – 10/2020  QA & Data Analyst         @ Cylindo (now Chaos)
+  └─ (initial commit)
 ```
 
 ### `$ cat toolbox.json`
 
 <p align="left">
   <b>Testing</b><br/>
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=playwright,postman,k6,swagger&perline=10" alt="Playwright, Postman, k6, Swagger"/>
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=playwright" alt="Playwright" title="Playwright" width="48"/> <img src="https://go-skill-icons.vercel.app/api/icons?i=postman" alt="Postman" title="Postman" width="48"/> <img src="https://go-skill-icons.vercel.app/api/icons?i=k6" alt="k6" title="k6" width="48"/> <img src="https://go-skill-icons.vercel.app/api/icons?i=swagger" alt="Swagger" title="Swagger" width="48"/><br/>
+  <sub>Playwright · Postman · k6 · Swagger</sub>
 </p>
 <p align="left">
   <b>AI-assisted engineering</b><br/>
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=claude,githubcopilot&perline=10" alt="Claude Code, GitHub Copilot"/>
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=claude" alt="Claude Code" title="Claude Code" width="48"/> <img src="https://go-skill-icons.vercel.app/api/icons?i=githubcopilot" alt="GitHub Copilot" title="GitHub Copilot" width="48"/><br/>
+  <sub>Claude Code · GitHub Copilot</sub>
 </p>
 <p align="left">
   <b>Code, CI/CD &amp; infra</b><br/>
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=ts,js,jenkins,docker,git,aws,mongodb&perline=10" alt="TypeScript, JavaScript, Jenkins, Docker, Git, AWS, MongoDB"/>
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=ts" alt="TypeScript" title="TypeScript" width="48"/> <img src="https://go-skill-icons.vercel.app/api/icons?i=js" alt="JavaScript" title="JavaScript" width="48"/> <img src="https://go-skill-icons.vercel.app/api/icons?i=jenkins" alt="Jenkins" title="Jenkins" width="48"/> <img src="https://go-skill-icons.vercel.app/api/icons?i=docker" alt="Docker" title="Docker" width="48"/> <img src="https://go-skill-icons.vercel.app/api/icons?i=git" alt="Git" title="Git" width="48"/> <img src="https://go-skill-icons.vercel.app/api/icons?i=aws" alt="AWS" title="AWS" width="48"/> <img src="https://go-skill-icons.vercel.app/api/icons?i=mongodb" alt="MongoDB" title="MongoDB" width="48"/><br/>
+  <sub>TypeScript · JavaScript · Jenkins · Docker · Git · AWS · MongoDB</sub>
 </p>
 <p align="left">
   <b>Process</b><br/>
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=jira,confluence&perline=10" alt="Jira, Confluence"/> <sub>+ TestRail</sub>
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=jira" alt="Jira" title="Jira" width="48"/> <img src="https://go-skill-icons.vercel.app/api/icons?i=confluence" alt="Confluence" title="Confluence" width="48"/> <img src="icons/testrail.svg" alt="TestRail" title="TestRail" width="48"/><br/>
+  <sub>Jira · Confluence · TestRail</sub>
 </p>
 
 ### `$ git status`
 
 ```text
-On branch exploring-ai
-Changes being worked on:
-  🤖  AI agents in QA: code review, test generation, self-healing tests
-  🧠  AI-assisted engineering with Claude Code & GitHub Copilot
-  🤝  Open to collaborate on Playwright, API & performance testing
+On branch side-projects
+
+Currently building:
+  modified:   lernzeit/              learn German from today's news, at your level
+  modified:   flight-deals-tracker/  find the cheapest return flights, anywhere
+  modified:   green-fever/           a plant tracker for our garden, built with a friend
+
+Currently exploring:
+  new file:   ai-agents-in-qa/       AI agents & AI-assisted engineering
 ```
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:1F9D55,100:6E4BD8" width="100%" alt=""/>
