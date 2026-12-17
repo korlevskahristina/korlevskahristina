@@ -47,6 +47,33 @@ Running 5 tests using 1 worker
   5 passed (7y)
 ```
 
+### `$ ls qa-portfolio/`
+
+Test automation projects in Playwright + TypeScript. Every one runs in GitHub Actions on each push, and every bug found is written up in a `BUGS.md`.
+
+<table>
+  <tr>
+    <td valign="top"><a href="https://github.com/korlevskahristina/ecommerce-api-tests"><b><code>ecommerce‑api‑tests</code></b></a></td>
+    <td valign="top">REST API automation · JSON schema validation · token security · response times<br/><sub>51 tests · 3 bugs found</sub></td>
+    <td valign="top"><a href="https://github.com/korlevskahristina/ecommerce-api-tests/actions"><img src="https://github.com/korlevskahristina/ecommerce-api-tests/actions/workflows/tests.yml/badge.svg" alt="ecommerce-api-tests tests"/></a></td>
+  </tr>
+  <tr>
+    <td valign="top"><a href="https://github.com/korlevskahristina/saucedemo-e2e-tests"><b><code>saucedemo‑e2e‑tests</code></b></a></td>
+    <td valign="top">E2E shop journeys · Page Object Model · mobile · accessibility<br/><sub>50 tests · 4 bugs found</sub></td>
+    <td valign="top"><a href="https://github.com/korlevskahristina/saucedemo-e2e-tests/actions"><img src="https://github.com/korlevskahristina/saucedemo-e2e-tests/actions/workflows/tests.yml/badge.svg" alt="saucedemo-e2e-tests tests"/></a></td>
+  </tr>
+  <tr>
+    <td valign="top"><a href="https://github.com/korlevskahristina/hotel-booking-tests"><b><code>hotel‑booking‑tests</code></b></a></td>
+    <td valign="top">API + E2E together · booking journey · price checks · boundary values<br/><sub>41 tests · 8 bugs found</sub></td>
+    <td valign="top"><a href="https://github.com/korlevskahristina/hotel-booking-tests/actions"><img src="https://github.com/korlevskahristina/hotel-booking-tests/actions/workflows/tests.yml/badge.svg" alt="hotel-booking-tests tests"/></a></td>
+  </tr>
+  <tr>
+    <td valign="top"><a href="https://github.com/korlevskahristina/bank-app-tests"><b><code>bank‑app‑tests</code></b></a></td>
+    <td valign="top">demo bank I built · transfers · concurrency · IDOR · rate limiting · XSS<br/><sub>91 tests · 1 bug found</sub></td>
+    <td valign="top"><a href="https://github.com/korlevskahristina/bank-app-tests/actions"><img src="https://github.com/korlevskahristina/bank-app-tests/actions/workflows/tests.yml/badge.svg" alt="bank-app-tests tests"/></a></td>
+  </tr>
+</table>
+
 ### `$ git log --oneline career`
 
 ```text
