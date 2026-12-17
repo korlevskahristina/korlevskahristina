@@ -60,22 +60,22 @@ Running 5 tests using 1 worker
 
 <p align="left">
   <b>Testing</b><br/>
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=playwright" alt="Playwright" title="Playwright" width="48"/> <img src="https://go-skill-icons.vercel.app/api/icons?i=postman" alt="Postman" title="Postman" width="48"/> <img src="https://go-skill-icons.vercel.app/api/icons?i=k6" alt="k6" title="k6" width="48"/> <img src="https://go-skill-icons.vercel.app/api/icons?i=swagger" alt="Swagger" title="Swagger" width="48"/><br/>
+  <img src="icons/playwright.svg" alt="Playwright" title="Playwright" width="48"/> <img src="icons/postman.svg" alt="Postman" title="Postman" width="48"/> <img src="icons/k6.svg" alt="k6" title="k6" width="48"/> <img src="icons/swagger.svg" alt="Swagger" title="Swagger" width="48"/><br/>
   <sub>Playwright · Postman · k6 · Swagger</sub>
 </p>
 <p align="left">
   <b>AI-assisted engineering</b><br/>
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=claude" alt="Claude Code" title="Claude Code" width="48"/> <img src="https://go-skill-icons.vercel.app/api/icons?i=githubcopilot" alt="GitHub Copilot" title="GitHub Copilot" width="48"/><br/>
+  <img src="icons/claude.svg" alt="Claude Code" title="Claude Code" width="48"/> <img src="icons/githubcopilot.svg" alt="GitHub Copilot" title="GitHub Copilot" width="48"/><br/>
   <sub>Claude Code · GitHub Copilot</sub>
 </p>
 <p align="left">
   <b>Code, CI/CD &amp; infra</b><br/>
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=ts" alt="TypeScript" title="TypeScript" width="48"/> <img src="https://go-skill-icons.vercel.app/api/icons?i=js" alt="JavaScript" title="JavaScript" width="48"/> <img src="https://go-skill-icons.vercel.app/api/icons?i=jenkins" alt="Jenkins" title="Jenkins" width="48"/> <img src="https://go-skill-icons.vercel.app/api/icons?i=docker" alt="Docker" title="Docker" width="48"/> <img src="https://go-skill-icons.vercel.app/api/icons?i=git" alt="Git" title="Git" width="48"/> <img src="https://go-skill-icons.vercel.app/api/icons?i=aws" alt="AWS" title="AWS" width="48"/> <img src="https://go-skill-icons.vercel.app/api/icons?i=mongodb" alt="MongoDB" title="MongoDB" width="48"/><br/>
+  <img src="icons/typescript.svg" alt="TypeScript" title="TypeScript" width="48"/> <img src="icons/javascript.svg" alt="JavaScript" title="JavaScript" width="48"/> <img src="icons/jenkins.svg" alt="Jenkins" title="Jenkins" width="48"/> <img src="icons/docker.svg" alt="Docker" title="Docker" width="48"/> <img src="icons/git.svg" alt="Git" title="Git" width="48"/> <img src="icons/aws.svg" alt="AWS" title="AWS" width="48"/> <img src="icons/mongodb.svg" alt="MongoDB" title="MongoDB" width="48"/><br/>
   <sub>TypeScript · JavaScript · Jenkins · Docker · Git · AWS · MongoDB</sub>
 </p>
 <p align="left">
   <b>Process</b><br/>
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=jira" alt="Jira" title="Jira" width="48"/> <img src="https://go-skill-icons.vercel.app/api/icons?i=confluence" alt="Confluence" title="Confluence" width="48"/> <img src="icons/testrail.svg" alt="TestRail" title="TestRail" width="48"/><br/>
+  <img src="icons/jira.svg" alt="Jira" title="Jira" width="48"/> <img src="icons/confluence.svg" alt="Confluence" title="Confluence" width="48"/> <img src="icons/testrail.svg" alt="TestRail" title="TestRail" width="48"/><br/>
   <sub>Jira · Confluence · TestRail</sub>
 </p>
 
