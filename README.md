@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/korlevskahristina/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://korlevskahristina.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-1F9D55?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://korlevskahristina.github.io/portfolio/"><img src="https://img.shields.io/badge/Resume-1F9D55?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume"/></a>
 </p>
 
 <br/>
