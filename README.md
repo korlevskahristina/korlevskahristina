@@ -13,7 +13,7 @@
 
 ### `$ whoami`
 
-QA Engineer with 7 years across test automation, QA coordination and team leadership.
+QA Engineer working across test automation, QA coordination and team leadership.
 I test web and mobile apps, write Playwright in TypeScript, and use AI to make quality work faster and smarter.
 
 #### In plain words
